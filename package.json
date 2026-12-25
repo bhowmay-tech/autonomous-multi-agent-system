@@ -1,0 +1,17 @@
+{
+  "name": "autonomous-multi-agent-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DAG orchestrator coordinating Planner, Researcher, Architect, Builder, and Reviewer agents with live execution trace.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/autonomous-multi-agent-system.git"
+  }
+}

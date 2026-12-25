@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { executeWorkflow, topologicalOrder } from '../src/engine.mjs';
+test('executes DAG in valid topological order', () => { const r = executeWorkflow('Ship MVP'); assert.equal(r.totalTasks, 5); assert.equal(r.trace[0].agent, 'Planner'); assert.equal(r.trace[4].agent, 'Reviewer'); });
+test('detects circular dependency', () => { assert.throws(() => topologicalOrder([{ id:'a', dependsOn:['b'] }, { id:'b', dependsOn:['a'] }]), /Cycle/); });
